@@ -1,0 +1,14 @@
+services:
+  nexus-app:
+    build:
+      context: .
+      target: production
+
+    image: nexus-docker-cicd:local
+
+    container_name: nexus-docker-cicd
+
+    ports:
+      - "18082:80"
+
+    restart: unless-stopped
